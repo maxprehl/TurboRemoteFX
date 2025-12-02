@@ -14,7 +14,7 @@ Windows Registry Editor Version 5.00
 ; Sets the maximum frame rate to 60 frames per second (FPS).
 ; https://docs.microsoft.com/en-US/troubleshoot/windows-server/remote/frame-rate-limited-to-30-fps
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations]
-"DWMFRAMEINTERVAL"=dword:15
+"DWMFRAMEINTERVAL"=dword:f
 
 ; Increase Windows Responsivness
 ; Source:https://www.reddit.com/r/killerinstinct/comments/4fcdhy/an_excellent_guide_to_optimizing_your_windows_10/
@@ -37,3 +37,4 @@ Windows Registry Editor Version 5.00
 "DisableBandwidthThrottling"=dword:00000001
 ; Enables large MTU packets.
 "DisableLargeMtu"=dword:00000000
+
